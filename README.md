@@ -23,6 +23,7 @@ While a terminal has the focus every key goes to the program in it, `Ctrl+G`,
 | `F9` | Hide the terminals of this RootTree (their shells keep running) |
 | `Shift+F9` | Open another terminal at the right |
 | `F7` | Next view |
+| `Alt+b` / `Alt+o` / `Alt+u` | Explorer / editor / Mark list of ge; type `Esc b` / `Esc o` / `Esc u` to send them to the program |
 | `Shift+PgUp` / `Shift+PgDn` | Scroll back / forward (5000 lines are kept). Typing goes back to the end |
 | `F12` | The next key sequence is for ge: `F12 C-x o`, `F12 C-x 0`, `F12 ESC x`, `F12 C-x C-c` ... |
 | `F12 e` | Show the text of the terminal in an editor beside it; the shell goes on |
